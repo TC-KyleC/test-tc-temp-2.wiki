@@ -1,4 +1,4 @@
-## 📂 Sales
+## 📂 💼 Sales
 
 - [Overview](Sales-Overview)
 - [Objection Handling](Sales-Objection-Handling)
